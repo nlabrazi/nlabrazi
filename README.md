@@ -33,7 +33,7 @@ You'll find that my life can be summed up in approximately 10 bullet points.
 ### 🚀 Featured Projects
 
 - 🎧 **[Sawt-AI](https://github.com/nlabrazi/sawt-ai)** ([Live](https://sawt-ai.nabster.dev)) — AI-powered web and Android app for Quranic verse recognition from audio recitations, Tajwid & verified French tafsir consultation, and Hadith search (`Nuxt 4`, `Vue 3`, `Capacitor`, `FastAPI`, `Python`, `Supabase`).
-- 🛰️ **[Sentinel](https://github.com/nlabrazi/sentinel)** — Self-hosted DevOps & VPS operations control plane with SSH discovery, one-click deployments with live SSE log streaming, cron supervision, Prometheus metrics, and Authentik OIDC SSO (`Nuxt 4`, `TypeScript`, `PostgreSQL`, `Drizzle ORM`, `Docker`).
+- 🎮 **[RiftVision](https://github.com/nlabrazi/riftvision)** — Multi-game portal with searchable encyclopedias, patch-note tracking, and a real-time League of Legends live match companion with an optional transparent Electron HUD overlay (`Nuxt 4`, `Vue 3`, `TypeScript`, `Tailwind CSS`, `Electron`).
 
 ---
 

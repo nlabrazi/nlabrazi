@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Replace Sentinel with RiftVision in Featured Projects
+- Lighten custom SVG icon tile backgrounds (`#323B50`) for better contrast in dark mode
+
+## [v0.1.0] - 2026-11-30
+
 ### Added
 
 - Add custom rounded-square SVG icons under `assets/icons/` linking directly to each technology's official website
