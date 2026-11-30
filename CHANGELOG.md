@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add RiftVision live link (`riftvision.nabster.dev`) and optimized WebP project banners under `assets/projects/`
+
+### Changed
+
+- Redesign Featured Projects as a two-column visual card layout with live/source CTAs and clickable mini stack icons
+
+## [v0.1.1] - 2026-11-30
+
 ### Changed
 
 - Replace Sentinel with RiftVision in Featured Projects
