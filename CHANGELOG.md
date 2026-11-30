@@ -1,12 +1,29 @@
-## [Unreleased] - 2026-03-01
+# Changelog
 
-### ✨ Feat
-- add new devicons
+All notable changes to this project will be documented in this file.
 
-### 🐛 Fix
-- typo on portfolio url
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-### 🔖 Others
-- fix images url
-- fix some images & url
-- new format
+## [Unreleased]
+
+### Added
+
+- Add custom rounded-square SVG icons under `assets/icons/` linking directly to each technology's official website
+- Add Featured Projects section highlighting Sawt-AI and Sentinel
+- Add daily stack and tooling icons (`Node.js`, `Python`, `FastAPI`, `Prisma`, `Drizzle ORM`, `Electron`, `Capacitor`, `Biome`, `Vitest`, `Playwright`, `Jenkins`, `Caddy`, `Grafana`, `Prometheus`, `Grafana Loki`)
+- Add `Previously Worked With` section for past technologies (`React`, `Ruby`, `Ruby on Rails`, `Microsoft SQL Server`, `Kibana`, `Datadog`, `Heroku`, `Railway`)
+- Add MIT `LICENSE` file and third-party brand mark attribution
+
+### Changed
+
+- Reorganize profile stack into Frontend & UI, Backend & Data, Testing & Quality, and DevOps & Observability sections
+- Update social link and badge from `twitter.com` to `x.com`
+- Update personal website link to `nabster.dev` and enhance tools overview
+- Migrate `CHANGELOG.md` to Keep a Changelog 1.1.0 format
+- Rework README layout and refresh icon set
+
+### Fixed
+
+- Fix English grammar and spelling issues in the profile bio
+- Fix portfolio and icon image URLs
