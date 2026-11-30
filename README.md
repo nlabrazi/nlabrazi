@@ -32,8 +32,49 @@ You'll find that my life can be summed up in approximately 10 bullet points.
 
 ### 🚀 Featured Projects
 
-- 🎧 **[Sawt-AI](https://github.com/nlabrazi/sawt-ai)** ([Live](https://sawt-ai.nabster.dev)) — AI-powered web and Android app for Quranic verse recognition from audio recitations, Tajwid & verified French tafsir consultation, and Hadith search (`Nuxt 4`, `Vue 3`, `Capacitor`, `FastAPI`, `Python`, `Supabase`).
-- 🎮 **[RiftVision](https://github.com/nlabrazi/riftvision)** — Multi-game portal with searchable encyclopedias, patch-note tracking, and a real-time League of Legends live match companion with an optional transparent Electron HUD overlay (`Nuxt 4`, `Vue 3`, `TypeScript`, `Tailwind CSS`, `Electron`).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sawt-ai.nabster.dev">
+        <img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/projects/sawt-ai.webp" alt="Sawt-AI Banner" width="100%" />
+      </a>
+      <br /><br />
+      <strong>🎧 <a href="https://sawt-ai.nabster.dev">Sawt-AI</a></strong>
+      <p>AI-powered Quranic verse recognition from live audio recitations, with Tajwid, verified French tafsir &amp; Hadith search.</p>
+      <p>
+        <a href="https://sawt-ai.nabster.dev"><img src="https://img.shields.io/badge/Live_App-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sawt-AI Live App" height="24" /></a>&nbsp;
+        <a href="https://github.com/nlabrazi/sawt-ai"><img src="https://img.shields.io/badge/Source-323B50?style=for-the-badge&logo=github&logoColor=white" alt="Sawt-AI Source Code" height="24" /></a>
+      </p>
+      <p>
+        <a href="https://nuxt.com/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/nuxt.svg" width="24" height="24" alt="Nuxt" title="Nuxt" /></a>&nbsp;
+        <a href="https://vuejs.org/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/vuejs.svg" width="24" height="24" alt="Vue.js" title="Vue.js" /></a>&nbsp;
+        <a href="https://capacitorjs.com/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/capacitor.svg" width="24" height="24" alt="Capacitor" title="Capacitor" /></a>&nbsp;
+        <a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/fastapi.svg" width="24" height="24" alt="FastAPI" title="FastAPI" /></a>&nbsp;
+        <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/python.svg" width="24" height="24" alt="Python" title="Python" /></a>&nbsp;
+        <a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/supabase.svg" width="24" height="24" alt="Supabase" title="Supabase" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://riftvision.nabster.dev">
+        <img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/projects/riftvision.webp" alt="RiftVision Banner" width="100%" />
+      </a>
+      <br /><br />
+      <strong>🎮 <a href="https://riftvision.nabster.dev">RiftVision</a></strong>
+      <p>Multi-game encyclopedia &amp; real-time League of Legends live match companion with an optional click-through Electron HUD overlay.</p>
+      <p>
+        <a href="https://riftvision.nabster.dev"><img src="https://img.shields.io/badge/Live_App-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="RiftVision Live App" height="24" /></a>&nbsp;
+        <a href="https://github.com/nlabrazi/riftvision"><img src="https://img.shields.io/badge/Source-323B50?style=for-the-badge&logo=github&logoColor=white" alt="RiftVision Source Code" height="24" /></a>
+      </p>
+      <p>
+        <a href="https://nuxt.com/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/nuxt.svg" width="24" height="24" alt="Nuxt" title="Nuxt" /></a>&nbsp;
+        <a href="https://vuejs.org/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/vuejs.svg" width="24" height="24" alt="Vue.js" title="Vue.js" /></a>&nbsp;
+        <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/typescript.svg" width="24" height="24" alt="TypeScript" title="TypeScript" /></a>&nbsp;
+        <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/tailwindcss.svg" width="24" height="24" alt="Tailwind CSS" title="Tailwind CSS" /></a>&nbsp;
+        <a href="https://www.electronjs.org/"><img src="https://raw.githubusercontent.com/nlabrazi/nlabrazi/master/assets/icons/electron.svg" width="24" height="24" alt="Electron" title="Electron" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
