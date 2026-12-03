@@ -42,7 +42,7 @@ You'll find that my life can be summed up in approximately 10 bullet points.
       <strong>🎧 <a href="https://sawt-ai.nabster.dev">Sawt-AI</a></strong>
       <p>AI-powered Quranic verse recognition from live audio recitations, with Tajwid, verified French tafsir &amp; Hadith search.</p>
       <p>
-        <a href="https://sawt-ai.nabster.dev"><img src="https://img.shields.io/badge/Live_App-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sawt-AI Live App" height="24" /></a>&nbsp;
+        <a href="https://sawt-ai.nabster.dev"><img src="https://img.shields.io/badge/Live_App-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sawt-AI Live App" height="24" /></a>&nbsp;
         <a href="https://github.com/nlabrazi/sawt-ai"><img src="https://img.shields.io/badge/Source-323B50?style=for-the-badge&logo=github&logoColor=white" alt="Sawt-AI Source Code" height="24" /></a>
       </p>
       <p>
@@ -62,7 +62,7 @@ You'll find that my life can be summed up in approximately 10 bullet points.
       <strong>🎮 <a href="https://riftvision.nabster.dev">RiftVision</a></strong>
       <p>Multi-game encyclopedia &amp; real-time League of Legends live match companion with an optional click-through Electron HUD overlay.</p>
       <p>
-        <a href="https://riftvision.nabster.dev"><img src="https://img.shields.io/badge/Live_App-F97316?style=for-the-badge&logo=googlechrome&logoColor=white" alt="RiftVision Live App" height="24" /></a>&nbsp;
+        <a href="https://riftvision.nabster.dev"><img src="https://img.shields.io/badge/Live_App-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="RiftVision Live App" height="24" /></a>&nbsp;
         <a href="https://github.com/nlabrazi/riftvision"><img src="https://img.shields.io/badge/Source-323B50?style=for-the-badge&logo=github&logoColor=white" alt="RiftVision Source Code" height="24" /></a>
       </p>
       <p>
