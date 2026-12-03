@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Refresh Sawt-AI and RiftVision project banner covers under `assets/projects/` from their updated screenshots
+- Align Sawt-AI (`#0F766E`) and RiftVision (`#4F46E5`) `Live App` badge colors in `README.md` with the new banners
+
+## [v0.2.0] - 2026-11-30
+
 ### Added
 
 - Add RiftVision live link (`riftvision.nabster.dev`) and optimized WebP project banners under `assets/projects/`
